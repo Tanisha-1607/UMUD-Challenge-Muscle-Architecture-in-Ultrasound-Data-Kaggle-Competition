@@ -97,9 +97,6 @@ We acknowledge the UMUD Challenge organizers, the authors and contributors of th
 - AmbrosM, “UMUD Quick and Dirty” — public Kaggle notebook cited by the preprocessing notebook. Add the exact notebook URL/version.
 - Add citations for the encoder architectures and segmentation libraries actually used, with exact versions where relevant. Background papers in the mirror include U-Net, PReLU, ResNeXt, and MobileNetV2; only cite those used by the final run.
 
-## License
-
-Choose a license for original code and documentation after checking competition data terms and third-party code/assets. A repository license does not grant rights to redistribute competition data or trained artifacts derived from restricted data.
 
 
 ## Licensing
