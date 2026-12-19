@@ -100,3 +100,8 @@ We acknowledge the UMUD Challenge organizers, the authors and contributors of th
 ## License
 
 Choose a license for original code and documentation after checking competition data terms and third-party code/assets. A repository license does not grant rights to redistribute competition data or trained artifacts derived from restricted data.
+
+
+## Licensing
+
+Original code and documentation in this repository are released under the MIT License; see [`LICENSE`](LICENSE). This license applies only to material authored for this repository. The Kaggle competition dataset is identified as CC BY-NC-SA 4.0 on its [data page](https://www.kaggle.com/competitions/umud-challenge-muscle-architecture-in-ultrasound-data/data), and is not included here. Dataset terms, competition rules, pretrained weights, copied third-party code, and generated artifacts may have separate conditions. Review [`DATA_AND_THIRD_PARTY_NOTICES.md`](DATA_AND_THIRD_PARTY_NOTICES.md) before redistributing any such material.
